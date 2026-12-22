@@ -13,6 +13,8 @@
   --color-rule: #d6d6d0;
   --color-code-fg: #262625;
   --color-code-string: #2b79a2;
+  --text-2xs: 0.625rem;
+  --text-2xs--line-height: 1rem;
 
   --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
     "Helvetica Neue", Arial, sans-serif;
@@ -79,7 +81,7 @@
     color: var(--color-foreground);
   }
 
-  header > div > a:hover {
+  header > div > a:first-child:hover {
     color: var(--color-foreground);
     text-decoration: none;
   }
