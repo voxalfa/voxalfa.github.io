@@ -1,0 +1,38 @@
+digraph outputs {
+  rankdir=LR;
+  splines=line;
+  bgcolor="transparent";
+  pad=0.2;
+  nodesep=0.3;
+  ranksep=1.6;
+
+  node [
+    shape=box,
+    style="rounded,filled",
+    fixedsize=true,
+    width=1.4,
+    height=0.42,
+    fontname="Helvetica,Arial,sans-serif",
+    fontsize=13,
+    color="#d6d6d0",
+    penwidth=0.5,
+    fillcolor="#ffffff",
+    fontcolor="#1d1d1b",
+    margin=0
+  ];
+  edge [color="#5f5f5a", penwidth=0.8, arrowsize=0.8];
+
+  vfa [
+    label=".vfa",
+    fillcolor="#8c391f",
+    color="#8c391f",
+    fontcolor="#ffffff",
+    fontsize=14
+  ];
+
+  vfa:e -> SVG:w;
+  vfa:e -> PDF:w;
+  vfa:e -> MIDI:w;
+  vfa:e -> MusicXML:w;
+  vfa:e -> Lyrics:w;
+}

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="128"
+   height="128"
+   viewBox="0 0 33.866667 33.866667"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="voxalfa.svg"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="2.8284271"
+     inkscape:cx="53.740116"
+     inkscape:cy="68.589358"
+     inkscape:window-width="1336"
+     inkscape:window-height="659"
+     inkscape:window-x="10"
+     inkscape:window-y="57"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1-7" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="matrix(0.913695,0,0,0.92,1.4615,1.354667)">
+    <rect
+       style="fill:#3b2e2a;fill-opacity:1;stroke:none;stroke-width:0.754542;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+       id="rect6-6"
+       width="37.065613"
+       height="36.811596"
+       x="-1.5995491"
+       y="-1.4724641"
+       ry="3.8802238" />
+    <g
+       id="layer1-7"
+       transform="matrix(0.889093,0,0,0.88299983,1.8594643,2.2956816)">
+      <path
+         style="fill:none;stroke:#c18639;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+         d="m 9.6382503,4.8485336 c -1.2999999,0 -1.6999999,0.8 -1.6999999,2.2 v 6.4000004 c 0,1.6 -0.7,2.4 -1.9,3.1 1.2,0.7 1.9,1.5 1.9,3.1 v 7.2 c 0,1.4 0.4,2.2 1.6999999,2.2"
+         id="brace-left-5"
+         transform="matrix(1,0,0,1.05245,-3.6,-0.904)" />
+      <circle
+         cx="15.748605"
+         cy="25.049999"
+         r="4.25"
+         style="fill:none;stroke:#ffffff;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+         id="circle1" />
+      <path
+         d="M 19.998606,25.05 V 4.2 h 4.35"
+         style="fill:none;stroke:#ffffff;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+         id="path1"
+         sodipodi:nodetypes="ccc" />
+      <circle
+         cx="27.6"
+         cy="25.35"
+         r="3.95"
+         style="fill:none;stroke:#ffffff;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stroke-dasharray:44.40000057,1.85000002;stroke-dashoffset:0"
+         id="circle2" />
+    </g>
+  </g>
+  <rect
+     style="fill:none;fill-opacity:1;stroke:none;stroke-width:1.59978;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers"
+     id="rect8"
+     width="14.850624"
+     height="12.076488"
+     x="0.86844164"
+     y="6.0747318"
+     ry="0.32086101" />
+</svg>
